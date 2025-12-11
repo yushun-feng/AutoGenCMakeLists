@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+algorithm_visualizer.py
+CMakeLists.txt
+
+
+# Virtual environments
+.venv

@@ -1,0 +1,10 @@
+[project]
+name = "cmakegen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "vispy>=0.13.0",
+    "numpy>=1.20.0",
+]
